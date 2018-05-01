@@ -1,1 +1,1 @@
-`<script src="https://gist.github.com/m2mIO-gister/5275324.js"></script>`
+[<script src="https://gist.github.com/m2mIO-gister/5275324.js"></script>](<script src="https://gist.github.com/m2mIO-gister/5275324.js"></script>)
